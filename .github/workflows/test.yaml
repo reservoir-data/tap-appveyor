@@ -25,12 +25,6 @@ jobs:
       pre-commit: true
       test-vars: |
         TAP_APPVEYOR_ACCOUNTS=${{ vars.TAP_APPVEYOR_ACCOUNTS }}
-      runtime-paths: |
-        tap_appveyor/**
-        tests/**
-        pyproject.toml
-        uv.lock
-        .github/workflows/**
     secrets:
       test-env: |
         TAP_APPVEYOR_TOKEN=${{ secrets.TAP_APPVEYOR_TOKEN }}
